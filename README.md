@@ -15,7 +15,7 @@
 <div align="center" style="display: flex; flex-direction: column; align-items: center; gap: 20px;">
 
   <div style="display: flex; justify-content: space-between; width: 100%; flex-wrap: nowrap;">
-     <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=omarzairi&show_icons=true&locale=en&layout=compact&hide=css,html&count_private=true&token=YOUR_GITHUB_TOKEN" alt="omarzairi" style="height: 195px; width: 41%; object-fit: contain;" />
+     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarzairi&show_icons=true&locale=en&layout=compact&hide=css,html&count_private=true&token=YOUR_GITHUB_TOKEN" alt="omarzairi" style="height: 195px; width: 41%; object-fit: contain;" />
     <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=omarzairi&show_icons=true&locale=en&count_private=true&token=YOUR_GITHUB_TOKEN" alt="omarzairi" style="height: 195px; width: 45%; object-fit: contain;" />
   </div>
 
