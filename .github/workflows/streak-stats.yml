@@ -8,6 +8,11 @@ on:
       - ".github/workflows/streak-stats.yml"
   workflow_dispatch:
 
+# Both card workflows run at the same time and push to main: run them one after the other.
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -30,4 +35,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add streak.svg
           git commit -m "Update streak stats" || exit 0
+          git pull --rebase origin main  # main may have moved while the card was built
           git push
