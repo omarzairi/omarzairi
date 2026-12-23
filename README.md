@@ -142,9 +142,7 @@ Arabic · English · French
   <img width="420" src="./stats.svg" alt="GitHub stats" />
 </td>
 <td width="50%" align="center" valign="top">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarzairi&show_icons=true&locale=en&layout=compact&hide=css,html&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
-  </a>
+  <img width="420" src="./langs.svg" alt="Top languages" />
 </td>
 </tr>
 <tr>
@@ -152,9 +150,7 @@ Arabic · English · French
   <img width="420" src="./streak.svg" alt="GitHub contribution streak" />
 </td>
 <td align="center" valign="top">
-  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-    <img width="420" src="https://github-readme-activity-graph.vercel.app/graph?username=omarzairi&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20activity" alt="Contribution activity graph" />
-  </a>
+  <img width="420" src="./activity.svg" alt="Contribution activity over the last 31 days" />
 </td>
 </tr>
 </tbody>
