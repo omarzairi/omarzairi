@@ -1,12 +1,15 @@
 <div align="center">
 
-<img src="https://cdna.artstation.com/p/assets/images/images/039/867/982/original/pixel-jeff-night2.gif" width="100%" alt="Night city pixel backdrop" style="max-height: 280px; width: 100%; object-fit: cover; object-position: center; display: block;" />
+<img src="./assets/banner.gif" width="100%" alt="Pixel art room at night" />
+<sub>Pixel art by <a href="https://www.artstation.com/pixeljeff">Pixel Jeff</a></sub>
 
 # Hi, I'm Omar
 
-**Software Engineer · DevOps enthusiast**
+**Software Engineer · DevOps · AI agents**
 
-I focus on backend services, cloud-native systems, and CI/CD automation, and I still love crafting full-stack and mobile experiences end to end, from APIs and data models to UIs people enjoy using.
+I focus on backend services, cloud-native systems, and CI/CD automation, and I still love crafting full-stack and mobile experiences end to end, from APIs and data models to UIs people enjoy using. Lately I build AI agents that plug into real platforms.
+
+Arabic · English · French
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Omar_Zairi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/omarzairi)
 [![GitHub](https://img.shields.io/badge/GitHub-omarzairi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omarzairi)
@@ -14,6 +17,21 @@ I focus on backend services, cloud-native systems, and CI/CD automation, and I s
 [![Email](https://img.shields.io/badge/Email-omar.zairi%40enicar.ucar.tn-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omar.zairi@enicar.ucar.tn)
 
 </div>
+
+---
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top"><b><a href="https://github.com/omarzairi/gambit-platform">Gambit</a></b><br>AI DevOps agent that plans Terraform, drives CI/CD and reviews code, with human approval before any infrastructure change.<br><sub>Python · LangGraph · MCP · Terraform · Kubernetes</sub></td>
+<td width="50%" valign="top"><b><a href="https://github.com/omarzairi/nabd">Nabd</a></b><br>Connected-healthcare platform: 10 services in 7 languages, from a home sensor to the ambulance.<br><sub>Go · Java · C# · Rust · gRPC · Kafka · Temporal · OpenShift</sub></td>
+</tr>
+<tr>
+<td valign="top"><b><a href="https://github.com/omarzairi/medical-visual-prompt-tuning">Medical Visual Prompt Tuning</a></b><br>One frozen Vision Transformer, three medical diagnosis tasks, 0.35% of the parameters trained. Team project.<br><sub>PyTorch · timm · Kaggle</sub></td>
+<td valign="top"><b><a href="https://github.com/omarzairi/wrapped">Wrapped</a></b><br>2D action game: a mummy prince against the wardens of the Egyptian underworld. 30 rooms, 7 boss fights.<br><sub>Java 17 · LibGDX · design patterns</sub></td>
+</tr>
+</table>
 
 ---
 
@@ -33,6 +51,8 @@ I focus on backend services, cloud-native systems, and CI/CD automation, and I s
 <td valign="middle"><a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a></td>
 <td valign="middle"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a></td>
 <td valign="middle"><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/rust/CE422B" alt="Rust" width="40" height="40"/></a></td>
 </tr></tbody></table>
 </details>
 
@@ -65,6 +85,11 @@ I focus on backend services, cloud-native systems, and CI/CD automation, and I s
 <td valign="middle"><a href="https://spring.io/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring" width="40" height="40"/></a></td>
 <td valign="middle"><a href="https://symfony.com" target="_blank" rel="noreferrer"><img src="https://symfony.com/logos/symfony_black_03.svg" alt="Symfony" width="40" height="40"/></a></td>
 <td valign="middle"><a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" alt="GraphQL" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://grpc.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grpc/grpc-original.svg" alt="gRPC" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/apachekafka/8b949e" alt="Kafka" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://temporal.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/temporal/8b949e" alt="Temporal" width="40" height="40"/></a></td>
 </tr></tbody></table>
 </details>
 
@@ -78,7 +103,7 @@ I focus on backend services, cloud-native systems, and CI/CD automation, and I s
 <td valign="middle"><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40"/></a></td>
 <td valign="middle"><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/></a></td>
 <td valign="middle"><a href="https://kubernetes.io" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" height="40"/></a></td>
-<td valign="middle"><a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.6.0/icons/githubactions.svg" alt="GitHub Actions" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" width="40" height="40"/></a></td>
 <td valign="middle"><a href="https://about.gitlab.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/gitlab/gitlab-icon.svg" alt="GitLab" width="40" height="40"/></a></td>
 <td valign="middle"><a href="https://www.nginx.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/></a></td>
 <td valign="middle"><a href="https://heroku.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="Heroku" width="40" height="40"/></a></td>
@@ -89,6 +114,19 @@ I focus on backend services, cloud-native systems, and CI/CD automation, and I s
 <td valign="middle"><a href="https://mochajs.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="Mocha" width="40" height="40"/></a></td>
 <td valign="middle"><a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"/></a></td>
 <td valign="middle"><a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://www.terraform.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://prometheus.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" alt="Prometheus" width="40" height="40"/></a></td>
+</tr></tbody></table>
+</details>
+
+<details>
+<summary><strong>AI & agents</strong></summary>
+<br>
+<table><tbody><tr>
+<td valign="middle"><a href="https://www.langchain.com/langgraph" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/langgraph/1C9C8C" alt="LangGraph" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://modelcontextprotocol.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/modelcontextprotocol/8b949e" alt="Model Context Protocol" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://qdrant.tech/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/qdrant/DC244C" alt="Qdrant" width="40" height="40"/></a></td>
+<td valign="middle"><a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40"/></a></td>
 </tr></tbody></table>
 </details>
 
@@ -117,12 +155,6 @@ I focus on backend services, cloud-native systems, and CI/CD automation, and I s
 <td valign="middle"><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40"/></a></td>
 </tr></tbody></table>
 </details>
-
----
-
-## Spoken languages
-
-Arabic · English · French
 
 ---
 
