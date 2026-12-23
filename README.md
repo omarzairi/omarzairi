@@ -1,7 +1,7 @@
 <div align="center">
 
-<img src="./assets/banner.gif" width="100%" alt="Pixel art room at night" />
-<sub>Pixel art by <a href="https://www.artstation.com/pixeljeff">Pixel Jeff</a></sub>
+<img src="./assets/banner.gif" width="100%" alt="Pixel art of Omar coding at a desk at night, with Times Square outside the window" />
+<sub>Pixel art by me</sub>
 
 # Hi, I'm Omar
 
