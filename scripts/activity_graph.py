@@ -31,7 +31,9 @@ def fetch_days(login: str, token: str) -> list[tuple[str, int]]:
 
 
 def render(days: list[tuple[str, int]]) -> str:
-    step = max(1, -(-max(count for _, count in days) // 3))   # 3 grid steps that cover the busiest day
+    busiest = max(count for _, count in days)
+    # 3 grid steps of a round size (1, 2, 5, 10, 20, 50...) that cover the busiest day
+    step = next(m * 10 ** e for e in range(9) for m in (1, 2, 5) if 3 * m * 10 ** e >= busiest)
     top = 3 * step
 
     def x(i: int) -> float:
