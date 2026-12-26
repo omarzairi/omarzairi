@@ -186,3 +186,11 @@ Arabic · English · French
 </tr>
 </tbody>
 </table>
+
+---
+
+<p align="center">
+  <img src="./assets/your-did-it.png" width="110" align="middle" alt="Wonky yellow star meme that says: your did it" />
+  &nbsp;&nbsp;<b>you scrolled this far, might as well <a href="https://github.com/omarzairi?tab=repositories">star a repo!</a></b>&nbsp;&nbsp;
+  <img src="./assets/your-did-it.png" width="110" align="middle" alt="" />
+</p>
